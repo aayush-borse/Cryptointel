@@ -1,0 +1,23 @@
+[
+  {
+    "address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa",
+    "blockchain": "bitcoin",
+    "risk_score": 0.1,
+    "confidence_level": 0.95,
+    "tags": ["genesis_block", "satoshi_nakamoto"]
+  },
+  {
+    "address": "1BvBMSEYstWetqTFn5Au4m4GFg7xJaNVN2",
+    "blockchain": "bitcoin",
+    "risk_score": 0.85,
+    "confidence_level": 0.7,
+    "tags": ["darknet", "suspicious"]
+  },
+  {
+    "address": "3J98t1WpEZ73CNmQviecrnyiWrnqRhWNLy",
+    "blockchain": "bitcoin",
+    "risk_score": 0.05,
+    "confidence_level": 0.9,
+    "tags": ["exchange", "verified"]
+  }
+]
